@@ -57,7 +57,7 @@ While the LangChain framework can be used standalone, it also integrates seamles
 - **[LangSmith Deployment](https://docs.langchain.com/langsmith/deployments)** — Deploy and scale agents with a purpose-built platform for long-running, stateful workflows
 
 ## Why use LangChain?
-
+s
 LangChain helps developers build applications powered by LLMs through a standard interface for models, embeddings, vector stores, and more.
 
 - **Real-time data augmentation** — Easily connect LLMs to diverse data sources and external/internal systems, drawing from LangChain's vast library of integrations with model providers, tools, vector stores, retrievers, and more
